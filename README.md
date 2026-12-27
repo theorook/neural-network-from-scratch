@@ -290,9 +290,3 @@ python experiments.py       # run every experiment
 python compare_pytorch.py   # compare with PyTorch
 python -m pytest            # run the tests
 ```
-
-## Limitations And Next Steps
-
-- Flattening each image discards which pixels are next to each other. A convolutional network would use that information and usually scores above 99% on MNIST.
-- There is no regularisation. Weight decay or dropout could reduce the overfitting.
-- The learning rate is fixed. Lowering it during training should smooth out the late jumps in loss.
