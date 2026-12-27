@@ -1,8 +1,8 @@
 # Neural Network From Scratch
 
-A neural network that recognises handwritten digits, built with only NumPy. The layers, activation functions, losses, backpropagation and gradient descent are all written by hand, with no machine learning library involved.
+This personal project builds on my interest in artificial intelligence/machine learning by creating a neural network from scratch, using only Python and NumPy to classify handwritten digits from 0 to 9. Instead of relying on a library such as TensorFlow or PyTorch, the layers, activation functions, loss functions, backpropagation and gradient descent are all implemented directly. The project allowed me to gain a deeper insight into how a neural network learns, as well as how choices such as the learning rate and activation function affect its performance.
 
-It reaches **97.8% accuracy** on the MNIST test set after about 3 seconds of training on a laptop CPU. Given the same starting weights and data, it matches an equivalent PyTorch model to within rounding error.
+The final network achieved **97.8% test accuracy** on the MNIST dataset after about 3 seconds of training on a laptop CPU. Given the same starting weights and data, it also matches an equivalent PyTorch model to within rounding error.
 
 ![Training curves](results/training_curves.png)
 
