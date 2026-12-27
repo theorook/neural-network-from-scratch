@@ -1,0 +1,8 @@
+numpy
+matplotlib
+
+# Only needed for compare_pytorch.py
+torch
+
+# Only needed for the tests
+pytest

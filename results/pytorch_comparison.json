@@ -1,0 +1,20 @@
+{
+  "float64": {
+    "steps": 2346,
+    "largest_loss_difference": 4.440892098500626e-16,
+    "numpy_test_accuracy": 0.9652,
+    "pytorch_test_accuracy": 0.9652,
+    "predictions_that_differ": 0,
+    "numpy_seconds_per_epoch": 0.24711715267039835,
+    "pytorch_seconds_per_epoch": 0.2861373333726078
+  },
+  "float32": {
+    "steps": 2346,
+    "largest_loss_difference": 0.014994904398918152,
+    "numpy_test_accuracy": 0.9657,
+    "pytorch_test_accuracy": 0.965,
+    "predictions_that_differ": 27,
+    "numpy_seconds_per_epoch": 0.12860965294142565,
+    "pytorch_seconds_per_epoch": 0.18142927763983607
+  }
+}
