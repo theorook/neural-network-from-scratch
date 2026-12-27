@@ -24,13 +24,7 @@ This section builds the network up one piece at a time, from a single neuron to 
 
 The network takes a 28x28 pixel image of a handwritten digit and decides which digit it is. Each of the 784 pixels (28 x 28) is one input, and each of the 10 possible digits is one output.
 
-```mermaid
-flowchart LR
-    A["Image<br>784 pixels"] --> B["Layer 1<br>128 neurons<br>+ ReLU"]
-    B --> C["Layer 2<br>64 neurons<br>+ ReLU"]
-    C --> D["Layer 3<br>10 scores"]
-    D --> E["Softmax<br>10 probabilities"]
-```
+![The network: a 784-pixel image passes through layers of 128, 64 and 10 neurons, then softmax gives 10 probabilities](images/network.svg)
 
 Inside are 109,386 adjustable numbers, which start out random. Training means repeating four steps until those numbers give good answers:
 

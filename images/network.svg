@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1028 144" width="1028" height="144" role="img" font-family="Helvetica, Arial, sans-serif" text-anchor="middle">
+<title>Network diagram: image, layer 1, layer 2, layer 3, softmax</title>
+<rect width="1028" height="144" rx="10" fill="#ffffff"/>
+<rect x="24" y="24" width="164" height="96" rx="8" fill="#e8eef7" stroke="#4c78a8" stroke-width="2"/>
+<text x="106.0" y="67.0" font-size="19" font-weight="bold" fill="#1f2328">Image</text>
+<text x="106.0" y="89.0" font-size="16" fill="#1f2328">784 pixels</text>
+<path d="M194 72.0H214" stroke="#57606a" stroke-width="2"/><path d="M222 72.0l-10 -6v12z" fill="#57606a"/>
+<rect x="228" y="24" width="164" height="96" rx="8" fill="#fdeedd" stroke="#e08a2e" stroke-width="2"/>
+<text x="310.0" y="56.0" font-size="19" font-weight="bold" fill="#1f2328">Layer 1</text>
+<text x="310.0" y="78.0" font-size="16" fill="#1f2328">128 neurons</text>
+<text x="310.0" y="100.0" font-size="16" fill="#1f2328">+ ReLU</text>
+<path d="M398 72.0H418" stroke="#57606a" stroke-width="2"/><path d="M426 72.0l-10 -6v12z" fill="#57606a"/>
+<rect x="432" y="24" width="164" height="96" rx="8" fill="#fdeedd" stroke="#e08a2e" stroke-width="2"/>
+<text x="514.0" y="56.0" font-size="19" font-weight="bold" fill="#1f2328">Layer 2</text>
+<text x="514.0" y="78.0" font-size="16" fill="#1f2328">64 neurons</text>
+<text x="514.0" y="100.0" font-size="16" fill="#1f2328">+ ReLU</text>
+<path d="M602 72.0H622" stroke="#57606a" stroke-width="2"/><path d="M630 72.0l-10 -6v12z" fill="#57606a"/>
+<rect x="636" y="24" width="164" height="96" rx="8" fill="#fdeedd" stroke="#e08a2e" stroke-width="2"/>
+<text x="718.0" y="67.0" font-size="19" font-weight="bold" fill="#1f2328">Layer 3</text>
+<text x="718.0" y="89.0" font-size="16" fill="#1f2328">10 scores</text>
+<path d="M806 72.0H826" stroke="#57606a" stroke-width="2"/><path d="M834 72.0l-10 -6v12z" fill="#57606a"/>
+<rect x="840" y="24" width="164" height="96" rx="8" fill="#e5f3e6" stroke="#4a9a55" stroke-width="2"/>
+<text x="922.0" y="67.0" font-size="19" font-weight="bold" fill="#1f2328">Softmax</text>
+<text x="922.0" y="89.0" font-size="16" fill="#1f2328">10 probabilities</text>
+</svg>
